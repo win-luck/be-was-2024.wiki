@@ -48,7 +48,7 @@
     - 실제로 Java BufferedInputStream의 Default Buffer Size는 8192Bytes이기에, 전송할 데이터의 크기가 8192Bytes를 넘지 않으면 사용하는 것이 바람직합니다.
 
 ## 2단계 - 다양한 컨텐츠 타입 지원
-### MIME 기본 학습
+### MIME란?
 - **MIME**는 Multipurpose Internet Mail Extensions의 약자입니다.
         - ASCII 기반의 코드만 전송하던 전자우편에 이미지, 동영상 등 다양한 데이터를 주고받기 위해 개발된 포맷입니다.
         - 인터넷에서 전송되는 **다양한 종류의 데이터(이미지, 음성, 영상 등)를 식별하기 위한 형식**이며, 브라우저가 서버로부터 받은 데이터를 해석할 때 사용합니다.
